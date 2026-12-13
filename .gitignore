@@ -1,0 +1,18 @@
+# environments and builds
+.venv/
+__pycache__/
+qwen-serve/target/
+fillmetal
+metalinfo
+
+# private: real OpenCode traffic, logs, drafts
+requests.log
+*.log
+private/
+
+# model files (download from Hugging Face; see README)
+model-meta/
+
+# machine-specific quality references (make your own with quality_gate.py --make-reference)
+quality_ref/
+.DS_Store

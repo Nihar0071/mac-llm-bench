@@ -1,0 +1,11 @@
+[package]
+name = "qwen-serve"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8"
+chrono = "0.4"
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1.54.2", features = ["full"] }
+tokio-stream = "0.1"

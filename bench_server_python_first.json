@@ -1,0 +1,93 @@
+{
+ "label": "python",
+ "one_agent": {
+  "wall_s": 17.6,
+  "tokens": 24,
+  "total_tok_s": 1.36,
+  "first_token_s_mean": 17.6,
+  "first_token_s_max": 17.6,
+  "requests": [
+   {
+    "first_token_s": 17.59,
+    "total_s": 17.59,
+    "tokens": 24,
+    "prompt_tokens": 6514,
+    "cached_tokens": 0
+   }
+  ]
+ },
+ "four_agents": {
+  "wall_s": 51.3,
+  "tokens": 133,
+  "total_tok_s": 2.59,
+  "first_token_s_mean": 31.5,
+  "first_token_s_max": 51.1,
+  "requests": [
+   {
+    "first_token_s": 11.81,
+    "total_s": 11.81,
+    "tokens": 24,
+    "prompt_tokens": 6510,
+    "cached_tokens": 3328
+   },
+   {
+    "first_token_s": 24.02,
+    "total_s": 24.02,
+    "tokens": 28,
+    "prompt_tokens": 6513,
+    "cached_tokens": 3328
+   },
+   {
+    "first_token_s": 38.96,
+    "total_s": 38.96,
+    "tokens": 53,
+    "prompt_tokens": 6510,
+    "cached_tokens": 3328
+   },
+   {
+    "first_token_s": 51.12,
+    "total_s": 51.12,
+    "tokens": 28,
+    "prompt_tokens": 6512,
+    "cached_tokens": 3328
+   }
+  ]
+ },
+ "four_chats": {
+  "wall_s": 61.1,
+  "tokens": 512,
+  "total_tok_s": 8.38,
+  "first_token_s_mean": 23.5,
+  "first_token_s_max": 46.8,
+  "requests": [
+   {
+    "first_token_s": 1.45,
+    "total_s": 13.97,
+    "tokens": 128,
+    "prompt_tokens": 33,
+    "cached_tokens": 0
+   },
+   {
+    "first_token_s": 15.38,
+    "total_s": 28.61,
+    "tokens": 128,
+    "prompt_tokens": 34,
+    "cached_tokens": 0
+   },
+   {
+    "first_token_s": 30.36,
+    "total_s": 45.23,
+    "tokens": 128,
+    "prompt_tokens": 39,
+    "cached_tokens": 0
+   },
+   {
+    "first_token_s": 46.81,
+    "total_s": 60.91,
+    "tokens": 128,
+    "prompt_tokens": 34,
+    "cached_tokens": 0
+   }
+  ]
+ }
+}

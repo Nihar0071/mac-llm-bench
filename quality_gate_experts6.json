@@ -1,0 +1,37 @@
+{
+ "label": "experts6",
+ "experts_per_token": 6,
+ "perplexity": {
+  "prose": 3.6199126988612504,
+  "code": 1.9001374563445543
+ },
+ "decode": {
+  "opencode_agent": {
+   "max_logit_diff": 12.95312,
+   "kl_mean": 0.26368,
+   "kl_max": 7.0866,
+   "same_top": 0.9531,
+   "answer_nll": 0.3745
+  },
+  "story": {
+   "max_logit_diff": 14.15625,
+   "kl_mean": 0.61591,
+   "kl_max": 3.4534,
+   "same_top": 0.625,
+   "answer_nll": 1.0407
+  },
+  "code": {
+   "max_logit_diff": 7.4375,
+   "kl_mean": 0.06904,
+   "kl_max": 1.0938,
+   "same_top": 0.9375,
+   "answer_nll": 0.1511
+  }
+ },
+ "tool_call_ok": true,
+ "reference_perplexity": {
+  "prose": 3.442854984358451,
+  "code": 1.8443339038200903
+ },
+ "verdict": "CHANGED"
+}

@@ -1,0 +1,44 @@
+{
+ "context_tokens": 6514,
+ "normal": {
+  "total_ms": 134.8,
+  "tok_s": 7.42,
+  "ssd_read_ms": 67.5,
+  "expert_lookup_ms": 2.5,
+  "wait_at_routing_ms": 50.7,
+  "wait_experts_ms": 0.0,
+  "wait_final_ms": 4.7,
+  "expert_reads_per_token": 150.9,
+  "python_and_dispatch_ms": 9.4
+ },
+ "detailed": {
+  "total_ms": 122.8,
+  "tok_s": 8.14,
+  "ssd_read_ms": 51.9,
+  "expert_lookup_ms": 1.8,
+  "wait_at_routing_ms": 34.4,
+  "wait_experts_ms": 22.3,
+  "wait_final_ms": 4.2,
+  "expert_reads_per_token": 106.7,
+  "python_and_dispatch_ms": 8.2
+ },
+ "no reads": {
+  "total_ms": 51.4,
+  "tok_s": 19.46,
+  "ssd_read_ms": 0.0,
+  "expert_lookup_ms": 0.9,
+  "wait_at_routing_ms": 41.4,
+  "wait_experts_ms": 0.0,
+  "wait_final_ms": 4.3,
+  "expert_reads_per_token": 0.0,
+  "python_and_dispatch_ms": 4.8
+ },
+ "summary": {
+  "ssd_ms": 67.5,
+  "gpu_up_to_routing_ms": 34.4,
+  "gpu_experts_ms": 22.3,
+  "gpu_output_head_ms": 4.2,
+  "cpu_other_ms": 10.0,
+  "overlap_ceiling_ms": 22.3
+ }
+}

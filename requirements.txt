@@ -1,0 +1,9 @@
+mlx==0.32.5
+numpy==1.26.4
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.7.0
+Jinja2==3.1.6
+# only for the PyTorch version (stream_qwen4.py) and compare_mlx_torch.py
+torch==2.14.0
