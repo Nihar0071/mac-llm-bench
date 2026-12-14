@@ -7,6 +7,8 @@ mixture-of-experts weights from the SSD. It decodes at about 8 tokens/s and serv
 Every change was benchmarked, and quality is checked with a gate that compares logits against the
 unmodified model. All measurements, including the ideas that didn't work, are in [RESULTS.md](RESULTS.md).
 
+The write-up: [Running a 114 GB model on a 48 GB Mac](https://x.com/NiharR007997/status/2132265592799543489) (X Article).
+
 ![Where each token's time goes](decode_time_breakdown.png)
 
 ## How it works
